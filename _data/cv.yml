@@ -1,10 +1,10 @@
 cv:
   name: Harsh Kumar Agarwal
   label: ML Researcher
-  email: Harsh-Kumar.Agarwal@inria.fr
-  location: Grenoble, France
+  email: harsh19423@iiitd.ac.in
+  location: Cambridge, United Kingdom
   image: ""
-  summary: ML researcher working on generative models, multimodal learning, and embodied AI. Currently pursuing a Master's in Artificial Intelligence at ENSIMAG/UFR IM²AG and conducting thesis research at INRIA Grenoble.
+  summary: ML researcher working on generative models, multimodal learning, and embodied AI. Currently a Research Intern at Five.ai in Cambridge, UK, following a Master's in Artificial Intelligence at ENSIMAG/UFR IM²AG and thesis research at INRIA Grenoble.
 
   social_networks:
     - network: LinkedIn
@@ -34,17 +34,25 @@ cv:
           - "GPA: 8.83 / 10"
 
     Experience:
+      - company: Five.ai
+        position: Research Intern
+        location: Cambridge, United Kingdom
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - "Research internship following the completion of my Master's thesis at INRIA Grenoble."
+
       - company: INRIA Grenoble
         position: ML Research Intern — RobotLearn Team
         location: Grenoble, France
         url: https://team.inria.fr/robotlearn/
         start_date: 2026-02
-        end_date: present
+        end_date: 2026-08
         summary: "Master's Thesis. Adviser: Dr. Xavier Alameda-Pineda."
         highlights:
-          - "Flow-Matching Models for Multimodal Action Generation: Developing generative architectures that integrate visual, auditory, and linguistic inputs to produce robot actions conditioned on emotional context."
-          - "Implementing flow-matching decoders with cross-attention mechanisms to leverage Qwen-3 Omni audio responses for embodied robotic decision making and control."
-          - "Training on BEAT2 dataset (SMPL-X body and FLAME facial representations)."
+          - "Flow-Matching Models for Multimodal Action Generation: Developed EMODY Flow, a flow-matching framework integrating visual, auditory, and linguistic inputs to produce emotion-conditioned full-body motion; accepted at the JAV-CG workshop, ACM Multimedia 2026."
+          - "Implemented flow-matching decoders with cross-attention mechanisms to leverage Qwen-3 Omni audio responses for embodied robotic decision making and control."
+          - "Trained on the BEAT2 dataset (SMPL-X body and FLAME facial representations)."
 
       - company: IBM
         position: Software/Firmware Developer
@@ -84,6 +92,16 @@ cv:
           - "Car Color Classification: Built k-NN classifier for 12-color car classification achieving ~80% accuracy."
 
     Publications:
+      - title: "EMODY Flow: Emotion-Aware Audio-Driven Full-Body Motion Generation"
+        authors:
+          - Harsh Kumar Agarwal
+          - Xavier Alameda-Pineda
+          - Olivier Perrotin
+        publisher: "1st International Workshop on Joint Audio-Video Comprehension and Generation (JAV-CG), ACM Multimedia 2026"
+        releaseDate: 2026-08
+        url: https://arxiv.org/abs/2609.16011
+        summary: "Accepted paper. A lightweight flow-matching framework that restores emotion sensitivity in audio-driven full-body motion generation, setting a new state of the art on BEAT2 and transferring zero-shot to facial animation."
+
       - title: "SICKLE: A Multi-Sensor Satellite Imagery Dataset Annotated With Multiple Key Cropping Parameters"
         authors:
           - Depanshu Sani
