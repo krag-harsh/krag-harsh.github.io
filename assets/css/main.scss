@@ -1,0 +1,218 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/* -----------------------------------------------------------------------------
+   Site customisations (everything above is the al_folio_core 1.0.11 original)
+   -------------------------------------------------------------------------- */
+
+/* One accent colour family for both themes */
+:root {
+  --global-theme-color: #1f5fa6;
+  --global-hover-color: #1f5fa6;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #74b3ee;
+  --global-hover-color: #74b3ee;
+  --global-text-color-light: #a3a3a3;
+}
+
+/* Regular instead of light body text */
+body {
+  font-weight: 400;
+}
+
+/* Solid top bar, so page text does not show through while scrolling */
+.navbar {
+  opacity: 1;
+}
+
+footer.sticky-bottom {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  font-size: 0.8rem;
+}
+
+/* Section titles that the theme hard-codes in lowercase */
+.post > article > h2 > a {
+  text-transform: capitalize;
+}
+
+.post > article h2 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Home: profile column */
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 0.75rem;
+
+  p {
+    display: block;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .profile {
+    margin-bottom: 1.25rem;
+
+    figure {
+      max-width: 14rem;
+    }
+  }
+}
+
+@media (min-width: 576px) {
+  .profile.float-right {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Home: contact icons under the name */
+.social.social-top {
+  text-align: left;
+  margin-bottom: 1rem;
+
+  .contact-icons {
+    font-size: 1.6rem;
+    line-height: 1;
+
+    a {
+      margin-right: 0.9rem;
+    }
+  }
+}
+
+/* Home: news */
+.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 1rem;
+
+  li {
+    display: flex;
+    margin-bottom: 0.4rem;
+  }
+
+  .news-date {
+    flex: 0 0 6rem;
+    color: var(--global-text-color-light);
+  }
+}
+
+/* Publications: outlined venue badge, larger figure, full-width text */
+.publications ol.bibliography li {
+  margin-bottom: 1.75rem;
+
+  .abbr abbr {
+    background-color: transparent;
+    border: 1px solid var(--global-theme-color);
+    color: var(--global-theme-color) !important;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .preview {
+    background-color: #ffffff;
+  }
+
+  .author > em {
+    border-bottom: 0;
+    font-weight: 700;
+  }
+
+  .links a.btn {
+    border-color: var(--global-divider-color);
+  }
+}
+
+@media (min-width: 576px) {
+  .publications ol.bibliography .row {
+    > .col-sm-2 {
+      flex: 0 0 25%;
+      max-width: 25%;
+    }
+
+    > .col-sm-8 {
+      flex: 0 0 75%;
+      max-width: 75%;
+    }
+  }
+}
+
+/* CV: readable contact table, and room for month-level dates */
+.cv {
+  .table-cv td {
+    color: var(--global-text-color);
+  }
+
+  .date-column {
+    transform: none;
+  }
+
+  .list-group-item {
+    list-style: none;
+  }
+
+  .list-group-item .badge {
+    font-size: 0.7rem;
+    text-transform: none !important;
+    white-space: nowrap;
+  }
+
+  p.location {
+    white-space: normal;
+  }
+}
+
+@media (min-width: 768px) {
+  .cv .list-group-item > .row {
+    > .col-md-2 {
+      flex: 0 0 24%;
+      max-width: 24%;
+      width: 24%;
+      padding-right: 0;
+    }
+
+    > .col-md-10 {
+      flex: 0 0 76%;
+      max-width: 76%;
+    }
+  }
+}

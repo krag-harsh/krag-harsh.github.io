@@ -16,6 +16,8 @@ giscus:
   repo_id: R_kgDOExample
   category: Comments
   category_id: DIC_kwDOExample
+# The site hides the demo posts; publish them again for this test build.
+exclude: [bin/, docs/, node_modules/, vendor, Gemfile, Gemfile.lock, README.md, package.json, package-lock.json, purgecss.config.js, _pages/about_einstein.md]
 YAML
 
 bundle exec jekyll build --config "_config.yml,${tmp_override}" -d "${tmp_site}" >/dev/null

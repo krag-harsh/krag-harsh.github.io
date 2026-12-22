@@ -83,7 +83,7 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
@@ -222,6 +222,23 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  # al-folio demo content: kept in the repo, not published
+  - _posts/
+  - _books/
+  - _teachings/
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/dropdown.md
+  - _pages/news.md
+  - _pages/plugins.md
+  - _pages/profiles.md
+  - _pages/repositories.md
+  - _pages/teaching.md
+  - assets/audio/
+  - assets/bibliography/
+  - assets/json/
+  - assets/plotly/
+  - assets/video/
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -331,7 +348,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Agarwal]
-  first_name: [Harsh, H.]
+  first_name: [Harsh Kumar, Harsh, H.]
 
   style: apa
   locale: en
@@ -394,7 +411,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

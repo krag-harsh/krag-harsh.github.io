@@ -4,7 +4,7 @@ cv:
   email: harsh19423@iiitd.ac.in
   location: Cambridge, United Kingdom
   image: ""
-  summary: ML researcher working on generative models, multimodal learning, and embodied AI. Currently a Research Intern at Five.ai in Cambridge, UK, following a Master's in Artificial Intelligence at ENSIMAG/UFR IM²AG and thesis research at INRIA Grenoble.
+  summary: ML researcher working on generative models, multimodal learning, and embodied AI. Currently a Research Intern at Five AI (Bosch) in Cambridge, UK, following a Master's in Artificial Intelligence at ENSIMAG/UFR IM²AG and thesis research at Inria Grenoble.
 
   social_networks:
     - network: LinkedIn
@@ -18,78 +18,79 @@ cv:
         location: Grenoble, France
         url: https://ensimag.grenoble-inp.fr/
         area: Artificial Intelligence
-        studyType: Master of Science
-        start_date: 2025-09
-        end_date: 2026-08
+        studyType: Master (M2)
+        start_date: Sept 2025
+        end_date: Aug 2026
 
       - institution: Indraprastha Institute of Information Technology Delhi
         location: New Delhi, India
         url: https://www.iiitd.ac.in/
-        area: "Computer Science, Specialization: BioScience"
+        area: "Computer Science, specialisation in Biosciences"
         studyType: Bachelor of Technology
-        start_date: 2019-08
-        end_date: 2023-05
+        start_date: Aug 2019
+        end_date: May 2023
         score: "8.83 / 10"
         highlights:
           - "GPA: 8.83 / 10"
 
     Experience:
-      - company: Five.ai
+      - company: Five AI (Bosch)
         position: Research Intern
         location: Cambridge, United Kingdom
-        start_date: 2026-09
-        end_date: present
+        start_date: Sept 2026
+        end_date: May 2027
+        summary: "Advisers: Dr. Kemal Oksuz and Dr. Puneet K. Dokania."
         highlights:
-          - "Research internship following the completion of my Master's thesis at INRIA Grenoble."
+          - "Vision encoders for driving VLAs: Developing efficient vision encoders for vision-language models (VLMs), and training strategies that help VLMs learn the features needed for vision-language-action (VLA) driving tasks."
 
-      - company: INRIA Grenoble
-        position: ML Research Intern — RobotLearn Team
+      - company: Inria Grenoble
+        position: Master's Thesis — RobotLearn Team
         location: Grenoble, France
         url: https://team.inria.fr/robotlearn/
-        start_date: 2026-02
-        end_date: 2026-08
-        summary: "Master's Thesis. Adviser: Dr. Xavier Alameda-Pineda."
+        start_date: Feb 2026
+        end_date: Aug 2026
+        summary: "Advisers: Dr. Olivier Perrotin and Dr. Xavier Alameda-Pineda."
         highlights:
-          - "Flow-Matching Models for Multimodal Action Generation: Developed EMODY Flow, a flow-matching framework integrating visual, auditory, and linguistic inputs to produce emotion-conditioned full-body motion; accepted at the JAV-CG workshop, ACM Multimedia 2026."
-          - "Implemented flow-matching decoders with cross-attention mechanisms to leverage Qwen-3 Omni audio responses for embodied robotic decision making and control."
-          - "Trained on the BEAT2 dataset (SMPL-X body and FLAME facial representations)."
+          - "EMODY Flow: Designed a lightweight flow-matching framework that generates full-body motion from speech and emotion; accepted for oral presentation at the JAV-CG workshop, ACM Multimedia 2026."
+          - "Built on a frozen Qwen3-Omni model, which drives parallel diffusion-transformer (DiT) generators for body pose and facial expressions."
+          - "State-of-the-art gesture quality on the BEAT2 dataset (SMPL-X body and FLAME facial representations)."
 
       - company: IBM
         position: Software/Firmware Developer
         location: Bangalore, India
-        start_date: 2023-07
-        end_date: 2025-07
+        start_date: Jul 2023
+        end_date: Jul 2025
         highlights:
-          - "Redundant BMC Architecture: Designed and implemented redundant Baseboard Management Controller (BMC) for POWER server systems. Expertise in low-level system robustness and fault tolerance."
-          - "PEL Parser Porting: Ported Platform Event Log (PEL) parser from C++ to Python, enabling cross-system deployment and improving code maintainability."
+          - "Redundant BMC Architecture: Worked on the design and implementation of redundant Baseboard Management Controllers (BMC) for IBM POWER servers."
+          - "PEL Parser Porting: Ported Platform Event Log (PEL) parser from C++ to Python, enabling its use across different systems and improving maintainability."
 
       - company: VISION Lab, IIIT Delhi
         position: Undergraduate Researcher
         location: New Delhi, India
-        start_date: 2022-01
-        end_date: 2023-04
+        start_date: Jan 2022
+        end_date: Apr 2023
         summary: "Adviser: Dr. Saket Anand."
         highlights:
-          - "AI for Agriculture — Multi-Spectral Satellite Image Analysis: Analyzed crop parameters using multi-spectral satellite imagery via Google Earth Engine. Applied semi-supervised learning techniques; published dataset paper at WACV 2024."
-          - "Hierarchical Semi-Supervised Image Classification: Extended HierMatch architecture to handle hierarchical label structures with unlabeled data at different hierarchy levels."
+          - "AI for Agriculture — Multi-Sensor Satellite Image Analysis: Downloaded and processed satellite imagery with Google Earth Engine. Applied semi-supervised learning to the limited labels; published dataset paper at WACV 2024 (oral)."
+          - "Hierarchical Semi-Supervised Image Classification: Extended HierMatch to image classification where the unlabeled data comes from a different level of the class hierarchy."
 
       - company: TCS Research
         position: ML Research Intern
         location: Remote
-        start_date: 2022-05
-        end_date: 2022-07
+        start_date: May 2022
+        end_date: Jul 2022
         highlights:
-          - "Self-Supervised Learning for Mitotic Cell Recognition: Predicted cancer stages via cell division counting. Applied DINO to learn robust single-cell image features without extensive manual annotation."
+          - "Self-Supervised Learning for Mitotic Cell Recognition: Applied DINO to extract single-cell image features for classifying cell division stage with few labels."
 
       - company: STAQU Technologies
         position: ML Research Intern
         location: Remote
-        start_date: 2021-06
-        end_date: 2021-08
+        start_date: Jun 2021
+        end_date: Aug 2021
         highlights:
-          - "Transformer-Based Action Recognition: Fine-tuned TimeSformer for video clip classification with real-time processing on streaming data."
-          - "Novel Object Detection from CCTV: Developed change-detection system using image differencing, deployed on streaming video."
-          - "Car Color Classification: Built k-NN classifier for 12-color car classification achieving ~80% accuracy."
+          - "Transformer-Based Action Recognition: Fine-tuned TimeSformer for video action recognition."
+          - "Novel Object Detection from CCTV: Detected new objects in CCTV footage by frame differencing."
+          - "Car Color Classification: Built a k-means classifier for 12 car colors, achieving ~80% accuracy on a custom dataset."
 
     Publications:
       - title: "EMODY Flow: Emotion-Aware Audio-Driven Full-Body Motion Generation"
@@ -100,7 +101,17 @@ cv:
         publisher: "1st International Workshop on Joint Audio-Video Comprehension and Generation (JAV-CG), ACM Multimedia 2026"
         releaseDate: 2026-08
         url: https://arxiv.org/abs/2609.16011
-        summary: "Accepted paper. A lightweight flow-matching framework that restores emotion sensitivity in audio-driven full-body motion generation, setting a new state of the art on BEAT2 and transferring zero-shot to facial animation."
+        summary: "Accepted for oral presentation. A lightweight flow-matching framework that restores emotion sensitivity in audio-driven full-body motion generation, setting a new state of the art on BEAT2 and transferring zero-shot to facial animation."
+
+      - title: "Cross-Cultural Recipe Transformation Via Neural Network and Encoder-Based Models"
+        authors:
+          - Vibhuti Dhar Khanduri
+          - Mansi Goel
+          - Lakshay Dabas
+          - Harsh Kumar Agarwal
+        publisher: "IEEE International Conference on Data Mining Workshops (ICDMW) 2025"
+        releaseDate: 2025-01
+        url: https://ieeexplore.ieee.org/abstract/document/11415937
 
       - title: "SICKLE: A Multi-Sensor Satellite Imagery Dataset Annotated With Multiple Key Cropping Parameters"
         authors:
@@ -115,70 +126,35 @@ cv:
         publisher: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2024"
         releaseDate: 2024-01
         url: https://openaccess.thecvf.com/content/WACV2024/html/Sani_SICKLE_A_Multi-Sensor_Satellite_Imagery_Dataset_Annotated_With_Multiple_Key_WACV_2024_paper.html
-        summary: "Accepted for oral presentation. Multi-spectral satellite dataset for key cropping parameters at 3m, 10m, and 30m resolutions."
-
-      - title: "Cross-Cultural Recipe Transformation Via Neural Network and Encoder-Based Models"
-        authors:
-          - Vibhuti Dhar Khanduri
-          - Mansi Goel
-          - Lakshay Dabas
-          - Harsh Kumar Agarwal
-        publisher: "IEEE International Conference on Data Mining Workshops (ICDMW) 2025"
-        releaseDate: 2025-01
-        url: ""
+        summary: "Accepted for oral presentation. Multi-sensor satellite dataset (Landsat-8, Sentinel-1, Sentinel-2) annotated with key cropping parameters."
 
     Skills:
       - name: Programming Languages
-        level: Expert
         icon: fa-solid fa-code
-        keywords: "Python, C++, Java, Bash — emphasis on PyTorch and GPU-accelerated training"
+        keywords: "Python, C++, Java, Bash"
 
       - name: ML/DL Frameworks
-        level: Expert
         icon: fa-solid fa-brain
         keywords: "PyTorch, Scikit-learn, NumPy, Pandas, MATLAB"
 
       - name: Research Areas
         icon: fa-solid fa-flask
-        keywords: "Generative Models (Flow-Matching, Diffusion), Multimodal Learning, Self-Supervised Learning (DINO), Computer Vision, Vision Transformers, Audio Processing"
+        keywords: "Generative Models (Flow-Matching, Diffusion), Multimodal Learning, Self-Supervised Learning (DINO), Computer Vision, Vision Transformers"
 
       - name: Coursework
         icon: fa-solid fa-book
-        keywords: "Generative and Multimodal AI, Advanced Machine Learning, Computer Vision, NLP/LLMs, Explainable AI, Linear Algebra, Data Structures & Algorithms, Network Biology"
-
-    Languages:
-      - name: English
-        summary: "Fluent"
-      - name: Hindi
-        summary: "Native"
+        keywords: "Generative and Multimodal AI, Advanced Machine Learning, Computer Vision, NLP/LLMs, Explainable AI, Linear Algebra, Genetics and Molecular Biology, Network Biology"
 
     Projects:
-      - name: "Cuisine Transformation via Semantic Recipe Embeddings"
-        summary: "Developed a neural network classifier for cuisine type identification from recipes. Created an unsupervised ingredient substitution method via semantic embeddings, achieving 90% accuracy in cuisine preservation after transformation. Published at ICDMW 2025."
-        start_date: 2022-08
-        end_date: 2022-12
-
-      - name: "Bird Species Classification from Audio"
-        summary: "End-to-end audio classification pipeline using Mel-Spectrograms and deep learning. Achieved 70% accuracy on bird species identification. Code available on GitHub."
-        start_date: 2022-03
-        end_date: 2022-05
-        url: https://github.com/krag-harsh/ML-proj
+      - name: "Cross-Cultural Recipe Transformation"
+        summary: "Developed a neural network classifier for cuisine type identification from recipes. Built an ingredient-substitution method from ingredient embeddings, reaching 90% accuracy on the target cuisine. Published at ICDMW 2025."
+        start_date: Aug 2022
+        end_date: Dec 2022
 
     Academic Service:
-      - company: IIIT Delhi
-        position: "Teaching Assistant — Computer Vision"
-        location: New Delhi, India
-        start_date: 2023-01
-        end_date: 2023-05
-
-      - company: IIIT Delhi
-        position: Student Mentor
-        location: New Delhi, India
-        start_date: 2022-01
-        end_date: 2022-08
-
-      - company: "BioBytes Computational Biology Club, IIIT Delhi"
-        position: Publicity Head
-        location: New Delhi, India
-        start_date: 2020-08
-        end_date: 2022-05
+      - label: Teaching Assistant
+        details: "Computer Vision course, IIIT Delhi (Jan 2023 – May 2023)"
+      - label: Student Mentor
+        details: "IIIT Delhi (Jan 2022 – Aug 2022)"
+      - label: Publicity Head
+        details: "BioBytes, the computational biology club of IIIT Delhi (Aug 2020 – May 2022)"

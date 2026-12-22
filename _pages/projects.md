@@ -1,9 +1,9 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Selected research projects and implementations.
-nav: true
+nav: false # only one project, already listed under publications
 nav_order: 3
 display_categories: [research]
 horizontal: false
