@@ -114,6 +114,7 @@ Feel free to reach out via email for research collaborations or opportunities.
   })();
 </script>
 
+<script defer src="{{ '/assets/previews/previews.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script defer src="{{ '/assets/figure/figure.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script defer src="{{ '/assets/drive/drive.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 

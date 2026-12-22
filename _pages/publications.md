@@ -18,3 +18,5 @@ nav_order: 2
 {% bibliography %}
 
 </div>
+
+<script defer src="{{ '/assets/previews/previews.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

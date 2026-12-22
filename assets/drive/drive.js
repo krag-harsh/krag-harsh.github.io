@@ -112,7 +112,7 @@
   /* ---------- Comments: each is shown once, when the car drives past at reading speed ---------- */
   const stops = [
     { text: "News ahead, slowing down", element: news, before: 130 },
-    { text: "Papers on the right, driving slowly", element: papers[min(1, papers.length - 1)], before: 20 },
+    { text: "Papers on the left, driving slowly", element: papers[min(1, papers.length - 1)], before: 20 },
   ];
   let bubbleTimer;
 
