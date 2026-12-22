@@ -176,7 +176,7 @@ footer.sticky-bottom {
   }
 }
 
-/* Home: robot in the left corner and globe in the right one, both just above the footer */
+/* Home: robot in the left corner, dotted figure in the middle and globe in the right corner, all just above the footer */
 .page-corners {
   position: relative;
   margin-bottom: -3rem;
@@ -277,7 +277,40 @@ html[data-theme="dark"] .robot-corner {
   }
 }
 
-@media (max-width: 991.98px) {
+/* Body made of dots that acts out emotions */
+.emotion-figure {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 50%;
+  width: 310px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--global-text-color);
+  font-size: 0.9rem;
+  text-align: center;
+  cursor: pointer;
+  transform: translateX(-50%);
+
+  &[hidden] {
+    display: none;
+  }
+
+  canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 6 / 5;
+  }
+}
+
+.emotion-name {
+  display: block;
+  margin-top: 0.4rem;
+  line-height: 1.2;
+  opacity: 0.7;
+}
+
+@media (max-width: 1199.98px) {
   .robot-corner {
     width: 440px;
     height: 220px;
@@ -286,6 +319,29 @@ html[data-theme="dark"] .robot-corner {
 
   .globe-corner {
     width: 170px;
+  }
+
+  .emotion-figure {
+    width: 270px;
+
+    canvas {
+      width: 210px;
+      margin: 0 auto;
+    }
+  }
+}
+
+/* Not enough room for three in a row: the figure goes above the other two */
+@media (max-width: 899.98px) {
+  .emotion-figure {
+    position: static;
+    display: block;
+    margin: 0 auto 1.5rem;
+    transform: none;
+
+    canvas {
+      width: 100%;
+    }
   }
 }
 

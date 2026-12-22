@@ -49,6 +49,11 @@ Feel free to reach out via email for research collaborations or opportunities.
 {% include selected_papers.liquid %}
 
 <div class="page-corners">
+  <button class="emotion-figure" id="emotion-figure" type="button" title="Click to change the emotion" hidden>
+    <canvas role="img" aria-label="Figure made of dots, gesturing in different emotions. Current emotion:"></canvas>
+    <span class="emotion-name"></span>
+  </button>
+
   <div class="robot-corner" id="robot-corner" data-src="{{ '/assets/robot/index.html' | relative_url }}">
     <img src="{{ '/assets/robot/still.png' | relative_url }}" alt="Black humanoid robot" loading="lazy" width="275" height="220">
   </div>
@@ -108,6 +113,8 @@ Feel free to reach out via email for research collaborations or opportunities.
     observer.observe(corner);
   })();
 </script>
+
+<script defer src="{{ '/assets/figure/figure.js' | relative_url }}"></script>
 
 <script>
   (function () {
