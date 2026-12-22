@@ -22,7 +22,7 @@
   /* ---------- Elements ---------- */
   const style = document.createElement("style");
   style.textContent = `
-    .drive { --drive-light: #f0a91b; position: fixed; top: 0; z-index: 0; display: none; height: 100vh; overflow: hidden; pointer-events: none; }
+    .drive { --drive-light: #f0a91b; position: fixed; top: 0; z-index: 0; display: none; height: 100vh; pointer-events: none; }
     html[data-theme="dark"] .drive { --drive-light: #ffe3a0; }
     .drive.is-active { display: block; }
     .drive svg { display: block; width: 100%; height: 100%; overflow: visible; }
