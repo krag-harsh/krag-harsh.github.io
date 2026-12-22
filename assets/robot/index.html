@@ -1,0 +1,45 @@
+---
+layout: null
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Interactive robot</title>
+    <!-- Kept in its own page: the Spline viewer needs WebAssembly, which the main site's security policy blocks. -->
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: transparent;
+      }
+      spline-viewer {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@splinetool/viewer@2.0.259/build/spline-viewer.webgl.js"
+      integrity="sha384-rSRAjjERJq4RR+8/ahFKCyEBymx2dGh+ya9icP5KFJFydQx1acdwN+yYmVubh4Iu"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <spline-viewer url="https://prod.spline.design/CVGtpU84JbOU-Z9F/scene.splinecode" events-target="global"></spline-viewer>
+    <script>
+      document.querySelector("spline-viewer").addEventListener("load-complete", function () {
+        window.parent.postMessage("robot-ready", window.location.origin);
+      });
+    </script>
+  </body>
+</html>

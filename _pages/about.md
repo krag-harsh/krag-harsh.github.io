@@ -13,7 +13,7 @@ profile:
     <p>Cambridge, United Kingdom</p>
     <p><a href="mailto:harsh19423@iiitd.ac.in">harsh19423@iiitd.ac.in</a></p>
 
-selected_papers: true
+selected_papers: false # included in the page body below, so the robot can come after it
 social: false # the icons are placed at the top of the page instead
 
 announcements:
@@ -43,3 +43,50 @@ Feel free to reach out via email for research collaborations or opportunities.
   <li><span class="news-date">Aug 2026</span> <span>Completed my Master's in Artificial Intelligence in Grenoble.</span></li>
   <li><span class="news-date">2025</span> <span>Our paper on <a href="https://ieeexplore.ieee.org/abstract/document/11415937">cross-cultural recipe transformation</a> was published at ICDMW 2025.</span></li>
 </ul>
+
+<h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Publications</a></h2>
+
+{% include selected_papers.liquid %}
+
+<div class="robot-panel" id="robot-panel" data-src="{{ '/assets/robot/index.html' | relative_url }}">
+  <img src="{{ '/assets/robot/still.png' | relative_url }}" alt="Black humanoid robot" loading="lazy" width="500" height="400">
+</div>
+<p class="robot-credit">Robot based on <a href="https://community.spline.design/file/615b9422-9985-43f6-8593-d7d7bc3b0be1">NEXBOT</a> by @aximoris (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), modified and made with Spline.</p>
+
+<script>
+  (function () {
+    /* Load the 3D robot only when it is scrolled into view, and only on devices with a cursor. */
+    var panel = document.getElementById("robot-panel");
+    var canHover = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 576px)").matches;
+    var lessMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    if (!panel || !canHover || lessMotion || saveData || !("IntersectionObserver" in window)) return;
+
+    function loadRobot() {
+      var frame = document.createElement("iframe");
+      frame.title = "Interactive robot that follows the cursor";
+      frame.tabIndex = -1;
+      frame.src = panel.dataset.src;
+      window.addEventListener("message", function (event) {
+        if (event.source === frame.contentWindow && event.data === "robot-ready") panel.classList.add("is-ready");
+      });
+      /* The frame only sees the cursor when it is over the robot, so pass on movement from the rest of the page. */
+      window.addEventListener("pointermove", function (event) {
+        if (!panel.classList.contains("is-ready")) return;
+        var box = frame.getBoundingClientRect();
+        var view = frame.contentWindow;
+        var position = { clientX: event.clientX - box.left, clientY: event.clientY - box.top, bubbles: true };
+        view.dispatchEvent(new view.PointerEvent("pointermove", position));
+        view.dispatchEvent(new view.MouseEvent("mousemove", position));
+      });
+      panel.appendChild(frame);
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      observer.disconnect();
+      loadRobot();
+    });
+    observer.observe(panel);
+  })();
+</script>
