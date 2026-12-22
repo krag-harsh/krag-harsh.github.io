@@ -359,6 +359,85 @@ html[data-theme="dark"] .robot-corner {
   }
 }
 
+/* Home: small self-driving car in the left margin, moved by scrolling. The script turns it on where there is room. */
+.drive {
+  --drive-light: #f0a91b;
+  position: absolute;
+  top: 0;
+  z-index: 0;
+  display: none;
+  pointer-events: none;
+
+  &.is-active {
+    display: block;
+  }
+
+  svg {
+    display: block;
+    overflow: visible;
+  }
+
+  .drive-dots,
+  .sensor {
+    fill: var(--global-theme-color);
+  }
+
+  .shell {
+    fill: var(--global-bg-color);
+    stroke: var(--global-text-color);
+    stroke-width: 1.3;
+    opacity: 0.85;
+  }
+
+  .glass {
+    fill: var(--global-text-color);
+    opacity: 0.35;
+  }
+
+  .beam-near {
+    stop-color: var(--drive-light);
+    stop-opacity: 0.32;
+  }
+
+  .beam-far {
+    stop-color: var(--drive-light);
+    stop-opacity: 0;
+  }
+}
+
+html[data-theme="dark"] .drive {
+  --drive-light: #ffe3a0;
+}
+
+.drive-bubble {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: 134px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.7rem;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  font-size: 0.75rem;
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+
+  &.is-visible {
+    opacity: 1;
+  }
+}
+
+@media print {
+  .drive {
+    display: none !important;
+  }
+}
+
 /* CV: readable contact table, and room for month-level dates */
 .cv {
   .table-cv td {
