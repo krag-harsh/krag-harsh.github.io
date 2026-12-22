@@ -13,6 +13,8 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  <br>Robot: <a href="https://community.spline.design/file/615b9422-9985-43f6-8593-d7d7bc3b0be1" target="_blank">NEXBOT</a> by @aximoris,
+  <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>, modified. Made with <a href="https://spline.design/" target="_blank">Spline</a>.
 keywords: machine learning, computer vision, generative models, multimodal learning, personal website
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)

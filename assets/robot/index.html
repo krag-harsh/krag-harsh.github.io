@@ -38,7 +38,10 @@ sitemap: false
     <spline-viewer url="https://prod.spline.design/CVGtpU84JbOU-Z9F/scene.splinecode" events-target="global"></spline-viewer>
     <script>
       document.querySelector("spline-viewer").addEventListener("load-complete", function () {
-        window.parent.postMessage("robot-ready", window.location.origin);
+        /* The scene opens with a 3-second zoom out from a close-up; show the robot once that is over. */
+        setTimeout(function () {
+          window.parent.postMessage("robot-ready", window.location.origin);
+        }, 3000);
       });
     </script>
   </body>
