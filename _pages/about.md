@@ -54,8 +54,8 @@ Feel free to reach out via email for research collaborations or opportunities.
     <span class="emotion-name"></span>
   </button>
 
-  <div class="robot-corner" id="robot-corner" data-src="{{ '/assets/robot/index.html' | relative_url }}">
-    <img src="{{ '/assets/robot/still.png' | relative_url }}" alt="Black humanoid robot" loading="lazy" width="275" height="220">
+  <div class="robot-corner" id="robot-corner" data-model="{{ '/assets/robot/robot.bin' | relative_url }}">
+    <img src="{{ '/assets/robot/robot.webp' | relative_url }}" alt="Black humanoid robot" loading="lazy" width="375" height="300">
   </div>
 
   <div class="globe-corner" id="globe-corner" role="img" aria-label="Globe marking India, France and the UK" data-src="{{ '/assets/globe/cobe.min.js' | relative_url }}" hidden>
@@ -71,51 +71,9 @@ Feel free to reach out via email for research collaborations or opportunities.
   </div>
 </div>
 
-<script>
-  (function () {
-    /* Load the 3D robot only when it is scrolled into view, and only on devices with a cursor. */
-    var corner = document.getElementById("robot-corner");
-    var canHover = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 576px)").matches;
-    var lessMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var saveData = navigator.connection && navigator.connection.saveData;
-    if (!corner || !canHover || lessMotion || saveData || !("IntersectionObserver" in window)) return;
-
-    function loadRobot() {
-      var frame = document.createElement("iframe");
-      frame.title = "Interactive robot that follows the cursor";
-      frame.tabIndex = -1;
-      frame.src = corner.dataset.src;
-      window.addEventListener("message", function (event) {
-        if (event.source === frame.contentWindow && event.data === "robot-ready") corner.classList.add("is-ready");
-      });
-      /* The frame only sees the cursor when it is over the robot, so pass on movement from the rest of the page.
-         Distances are halved because the frame is much smaller than the page. */
-      window.addEventListener("pointermove", function (event) {
-        if (!corner.classList.contains("is-ready")) return;
-        var box = frame.getBoundingClientRect();
-        var view = frame.contentWindow;
-        var position = {
-          clientX: box.width / 2 + (event.clientX - box.left - box.width / 2) / 2,
-          clientY: box.height / 2 + (event.clientY - box.top - box.height / 2) / 2,
-          bubbles: true,
-        };
-        view.dispatchEvent(new view.PointerEvent("pointermove", position));
-        view.dispatchEvent(new view.MouseEvent("mousemove", position));
-      });
-      corner.appendChild(frame);
-    }
-
-    var observer = new IntersectionObserver(function (entries) {
-      if (!entries[0].isIntersecting) return;
-      observer.disconnect();
-      loadRobot();
-    });
-    observer.observe(corner);
-  })();
-</script>
-
 <script defer src="{{ '/assets/previews/previews.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script defer src="{{ '/assets/figure/figure.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script defer src="{{ '/assets/robot/robot.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script defer src="{{ '/assets/drive/drive.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
 <script>
